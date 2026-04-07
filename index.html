@@ -162,7 +162,7 @@
                 <path d="M28 12L32 16L28 20M32 16H22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             
-            <h2>SmartPara</h2>
+            <h2>SmartPara Access</h2>
             
             <div class="input-group">
                 <label>Identifiant Utilisateur</label>
@@ -234,7 +234,7 @@
             const errorMsg = document.getElementById('login-error');
 
             // MISE À JOUR : On accepte votre nom d'utilisateur
-            if(user === "admin" && pass === "1234") {
+            if(user === "" && pass === "1234") {
                 document.getElementById('auth-screen').style.transition = "0.5s ease";
                 document.getElementById('auth-screen').style.opacity = "0";
                 
